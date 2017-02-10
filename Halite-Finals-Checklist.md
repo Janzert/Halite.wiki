@@ -2,6 +2,7 @@ As little manual code or database manipulation should be done as possible. Best 
 
 1. Close submissions.
 1. Stop game tasks being handed out.
+     * See [PR #400](https://github.com/HaliteChallenge/Halite/pull/400)
 1. Wait for all compilation and game tasks to complete.
      * Game tasks could be killed, but compile tasks should be allowed to complete
 1. Backup database.
@@ -17,5 +18,6 @@ As little manual code or database manipulation should be done as possible. Best 
      * See [PR #397](https://github.com/HaliteChallenge/Halite/pull/397)
 1. Change seeding method to choose the player ordered by the least number of games played.
      * This is most similiar to the 'least recent' seeding during the open contest but 'least recent' can still lead to game imbalances.
+     * See [PR #400](https://github.com/HaliteChallenge/Halite/pull/400)
 1. Enable game tasks again.
 1. Yay, the finals are running.
