@@ -12,7 +12,6 @@ As little manual code or database manipulation should be done as possible. Best 
      * This would keep the final open contest ranks as the previous version.
      * The previous fully compiled bot should be kept as the new version of course.
      * Essentially the equivalent of the two queries at lines 138 and 134 of ManagerAPI.php
-     * Q: Is there anything version number specific in the worker bot download code path?
 1. Change seeding method to choose the player ordered by the least number of games played.
      * This is most similiar to the 'least recent' seeding during the open contest but 'least recent' can still lead to game imbalances.
 1. Enable game tasks again.
