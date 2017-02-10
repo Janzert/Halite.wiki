@@ -4,6 +4,8 @@ As little manual code or database manipulation should be done as possible. Best 
 1. Stop game tasks being handed out.
 1. Wait for all compilation and game tasks to complete.
      * Game tasks could be killed, but compile tasks should be allowed to complete
+1. Backup database.
+     * Taking a full snapshot of the server wouldn't hurt.
 1. Record the maximum gameID in the database and publish it somewhere.
      * This is the final game played in the open contest and will allow those downloading game results to tell where the finals start
 1. Reset all workers to get a fresh docker running.
