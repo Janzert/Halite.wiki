@@ -9,9 +9,9 @@ As little manual code or database manipulation should be done as possible. Best 
        `[compState]`  
        `noGameTasks = true`
 1. Wait for all compilation and game tasks to complete.
-     * Game tasks could be killed, but compile tasks should be allowed to complete
-     * Worker communication more recent than the time games are stopped indicates game has finished
-     * `SELECT COUNT(*) FROM User WHERE compileStatus != 0` returning 0 ensures all compilation has finished.
+     * See [PR #401](https://github.com/HaliteChallenge/Halite/pull/401)
+     * `cd Halite/admin`
+       `./checkTaskCompletion.py`
 1. Backup database.
      * Taking a full snapshot of the server wouldn't hurt.
 1. Record the maximum gameID in the database and publish it somewhere.
