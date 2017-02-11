@@ -16,6 +16,7 @@ As little manual code or database manipulation should be done as possible. Best 
      * Taking a full snapshot of the server wouldn't hurt.
 1. Record the maximum gameID in the database and publish it somewhere.
      * This is the final game played in the open contest and will allow those downloading game results to tell where the finals start
+     * The gameID is printed out by `checkTaskCompletion.py` above.
 1. Reset all workers to get a fresh docker running.
 1. Reset player mu, sigma and games played.
      * See [PR #397](https://github.com/HaliteChallenge/Halite/pull/397)
