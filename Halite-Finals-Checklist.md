@@ -10,7 +10,7 @@ As little manual code or database manipulation should be done as possible. Best 
        `noGameTasks = true`
 1. Wait for all compilation and game tasks to complete.
      * See [PR #401](https://github.com/HaliteChallenge/Halite/pull/401)
-     * `cd Halite/admin`
+     * `cd Halite/admin`  
        `./checkTaskCompletion.py`
 1. Record the maximum gameID in the database and publish it somewhere.
      * This is the final game played in the open contest and will allow those downloading game results to tell where the finals start
