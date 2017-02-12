@@ -1,5 +1,3 @@
-As little manual code or database manipulation should be done as possible. Best case is that all steps in the checklist are accomplished by configuration settings or running a script.
-
 1. Close submissions.
      * See [PR #402](https://github.com/HaliteChallenge/Halite/pull/402)
      * In `halite.ini` set:  
